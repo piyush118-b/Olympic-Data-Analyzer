@@ -37,6 +37,24 @@ A comprehensive data analysis dashboard built with Streamlit for exploring and v
 ### Prerequisites
 - Python 3.8+
 - pip (Python package manager)
+- Git
+
+### Fork and Clone the Repository
+
+1. **Fork the repository**
+   - Click the 'Fork' button at the top-right of the [repository page](https://github.com/piyush118-b/Olympic-Data-Analyzer)
+   - This will create a copy of the repository in your GitHub account
+
+2. **Clone your forked repository**
+   ```bash
+   git clone https://github.com/your-username/Olympic-Data-Analyzer.git
+   cd Olympic-Data-Analyzer
+   ```
+
+3. **Add upstream repository**
+   ```bash
+   git remote add upstream https://github.com/piyush118-b/Olympic-Data-Analyzer.git
+   ```
 
 ### Installation
 
